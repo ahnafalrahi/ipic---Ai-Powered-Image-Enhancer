@@ -1,6 +1,6 @@
+import React from 'react'
 
-
-function ImageUpload() {
+const ImageUpload = () => {
   return (
     <div className="bg-white shadow-lg rounded-2xl p-6 w-full max-w-2xl">
 
@@ -26,3 +26,4 @@ function ImageUpload() {
 }
 
 export default ImageUpload
+

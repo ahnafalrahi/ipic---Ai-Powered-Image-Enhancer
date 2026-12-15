@@ -1,6 +1,6 @@
 
 import Home from './components/Home'
-import ImageUpload from './components/imageupload'
+import ImageUpload from './components/ImageUpload-temp'
 
 function App() {
   return (
